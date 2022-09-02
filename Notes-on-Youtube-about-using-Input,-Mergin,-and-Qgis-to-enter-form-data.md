@@ -15,4 +15,7 @@ Notes:
   * contain background imagery
   * to be stored on device and not synced for offline use in bad cell locations
 * Large projects can produce tons of data you don't want everyone syncing
+* Lookup tables allow you to store input values but not long versions of names or all of the possible inputs to avoid higher sync overhead
+* need to train to make sure device has captured GPS before recording a point
+* Another app that uses image/button-based data entry might work better for biodiversity surveys
 
